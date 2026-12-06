@@ -1,11 +1,11 @@
 # Template for Formula/agentmail.rb in patrickhilker/homebrew-tap.
-# The release workflow fills in 0.5.0 and 262b4ddda23bf541da5f978c37fbc54f5f1defbc804b363ae56c3a3c61877f25 and pushes it to the tap.
+# The release workflow fills in 0.6.0 and aee3a63289b3ff40ebf565a33386ffc3a9ae272815a5ed51b6278dbf17f6c742 and pushes it to the tap.
 class Agentmail < Formula
   desc "Email for AI agents on a catch-all IMAP/SMTP mailbox"
   homepage "https://github.com/patrickhilker/agentmail"
-  url "https://github.com/patrickhilker/agentmail/releases/download/v0.5.0/agentmail.mjs"
-  version "0.5.0"
-  sha256 "262b4ddda23bf541da5f978c37fbc54f5f1defbc804b363ae56c3a3c61877f25"
+  url "https://github.com/patrickhilker/agentmail/releases/download/v0.6.0/agentmail.mjs"
+  version "0.6.0"
+  sha256 "aee3a63289b3ff40ebf565a33386ffc3a9ae272815a5ed51b6278dbf17f6c742"
   license "MIT"
 
   depends_on "node"
